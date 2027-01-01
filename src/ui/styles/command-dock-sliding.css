@@ -289,15 +289,15 @@
 
 #command-dock .dock-popover-content .button-grid {
   align-items: stretch;
-  min-height: 3.7rem;
+  min-height: 2.9rem;
 }
 
 #command-dock .dock-popover-content .style-btn {
   flex: 1 1 0;
   min-width: 3.6rem;
-  min-height: 3.7rem;
+  min-height: 2.9rem;
   height: 100%;
-  padding: 0.45rem 0.3rem;
+  padding: 0.32rem 0.24rem;
 }
 
 #command-dock .dock-popover-content .btn-icon {

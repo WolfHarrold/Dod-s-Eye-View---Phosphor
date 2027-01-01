@@ -34,19 +34,3 @@
 @import './src/ui/styles/segmented-control.css';
 @import './src/ui/styles/skins.css';
 @import './src/ui/styles/cyber.css';
-
-/* Button size trim: a bit smaller, same look. Sizes only. */
-.bhote-event-story-nav > button {
-  min-height: 42px;
-}
-.sl-photo-step {
-  height: 38px;
-  margin-top: -19px;
-}
-#command-dock .dock-popover-content .button-grid {
-  min-height: 2.9rem;
-}
-#command-dock .dock-popover-content .style-btn {
-  min-height: 2.9rem;
-  padding: 0.32rem 0.24rem;
-}

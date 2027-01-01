@@ -453,7 +453,7 @@ html:not([lang='en']) .bhote-event-date {
 
 .bhote-event-story-nav > button {
   width: 34px;
-  min-height: 54px;
+  min-height: 42px;
   padding: 0;
   border: 1px solid rgba(88, 196, 218, 0.3);
   border-radius: 4px;
